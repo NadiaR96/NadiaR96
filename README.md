@@ -42,10 +42,10 @@ I tend to focus on systems where:
 ## Tech
 
 **Cloud & Infrastructure:**
-AWS (Lambda, SQS, CloudWatch, Lex, Connect) | DevOps (Terraform, env0, CDKTF, CI/CD)
+AWS (Lambda, SQS, DocumentDB, CloudWatch, Lex, Connect) | DevOps & Security (Terraform, HashiCorp Vault, SonarQube, Jenkins, GitHub Actions, env0, CDKTF)
 
-**Backend & Systems:**
-Python | Go | Ruby | Node.js | PHP
+**Backend & AI Systems:**
+Python | Go | Ruby | Node.js | Java | Google ADK | Hugging Face
 
 **Frontend, Tooling & UI:**
 TypeScript | React | Next.js | Streamlit
