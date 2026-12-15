@@ -22,6 +22,12 @@ A constraint-aware LLM evaluation, benchmarking, and decision-support control pl
 *   **Multi-Objective Bounded Scoring**: Built an evaluation engine computing lexical (`BLEU`, `ROUGE`), semantic (`BERTScore`), and groundedness (`faithfulness`, `hallucination`) signals across five bounded `[0, 1]` utility strategies (`balanced`, `quality`, `cost_aware`, `latency_aware`, `rag`).
 *   **Confidence-Gated Recommendations & Drift Monitoring**: Implemented reliability guardrails that surface structured failure-mode diagnostics (`LOW_SEPARATION`, `HIGH_VARIANCE`, `INSUFFICIENT_DATA`) and explicitly abstain when evidence is weak, paired with sliding-window live degradation tracking.
 *   **Contract-Driven Control Room**: Engineered a typed Next.js + TypeScript web interface generated from FastAPI OpenAPI schemas with dynamic model registry CRUD (`GET`/`POST`/`DELETE /models`) and 107+ CI-verified unit tests.
+
+### 🧹 Agent-GC: Memory-Bounded Task Governance Engine | [Repository](https://github.com/NadiaR96/agent-gc)
+A lightweight, configuration-driven CLI governance engine that audits and reaps stale AI agent workflows while strictly enforcing an absolute **15MB physical RAM ceiling (RSS)**.
+*   **Non-Intrusive Governance Boundaries**: Built runtime middleware decorators (`@enforce_governance_boundary`) wrapping agent execution loops to isolate heap allocation footprints without coupling resource limits to core business logic.
+*   **OS-Level Memory & Zombie Process Auditing**: Utilized `psutil` kernel interfaces to sample live Resident Set Size (RSS), trigger forced cyclic garbage collection (`gc.collect`) when thresholds breach, and reap orphaned child subshells.
+*   **Contract-Driven Task Ingestion**: Enforced strict schema validation via **Typer** and **Pydantic** (`ttl_days`, run metadata, ownership contracts) backed by an automated **Pytest** verification matrix.
   
 ## Other Work
 - **Agent Orchestration & Evaluation Framework**  
