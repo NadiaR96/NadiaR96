@@ -18,11 +18,11 @@ An autonomous, self-healing infrastructure automation platform built natively in
 *   **Defensive Test Matrix**: Fortified across all three application layers with dedicated multi-language unit test suites (**RSpec, Go Testing, Pytest**) validating cryptographic boundaries, data parsing streams, and exception fallbacks.
 
 ### 📊 LLM Evaluation Platform | [Repository](https://github.com/NadiaR96/llm-evaluation-platform)
-A multi-strategy evaluation framework designed to audit and benchmark large language model inference outputs against stringent enterprise constraints.
-*   **Production Quality Guardrails**: Architected automated pipelines to evaluate incoming model telemetry against performance matrices, tracking real-time latency thresholds, cost variations, and safety vector alignment.
-*   **Decoupled Async Pipelines**: Structured robust **AWS data pathways (Lambda, SQS, CloudWatch)** to handle high-frequency evaluation requests asynchronously, preventing transaction blockages across multi-tenant environments.
-*   **Structured Token Analysis**: Built custom feature extraction blocks to parse structural outputs, verify prompt template integrity, and enforce strict reliability metrics on production-grade RAG and AI agent workflows.
-
+A constraint-aware LLM evaluation, benchmarking, and decision-support control plane built with **FastAPI**, **Next.js (TypeScript)**, and **Hugging Face Transformers**.
+*   **Multi-Objective Bounded Scoring**: Built an evaluation engine computing lexical (`BLEU`, `ROUGE`), semantic (`BERTScore`), and groundedness (`faithfulness`, `hallucination`) signals across five bounded `[0, 1]` utility strategies (`balanced`, `quality`, `cost_aware`, `latency_aware`, `rag`).
+*   **Confidence-Gated Recommendations & Drift Monitoring**: Implemented reliability guardrails that surface structured failure-mode diagnostics (`LOW_SEPARATION`, `HIGH_VARIANCE`, `INSUFFICIENT_DATA`) and explicitly abstain when evidence is weak, paired with sliding-window live degradation tracking.
+*   **Contract-Driven Control Room**: Engineered a typed Next.js + TypeScript web interface generated from FastAPI OpenAPI schemas with dynamic model registry CRUD (`GET`/`POST`/`DELETE /models`) and 107+ CI-verified unit tests.
+  
 ## Other Work
 - **Agent Orchestration & Evaluation Framework**  
   Built to explore how agent workflows can be executed and evaluated consistently rather than treated as one-off runs  
@@ -45,7 +45,7 @@ I tend to focus on systems where:
 AWS (Lambda, SQS, DocumentDB, CloudWatch, Lex, Connect) | DevOps & Security (Terraform, HashiCorp Vault, SonarQube, Jenkins, GitHub Actions, env0, CDKTF)
 
 **Backend & AI Systems:**
-Python | Go | Ruby | Node.js | Java | Google ADK | Hugging Face
+Python | FastAPI | Go | Ruby | Node.js | Java | Google ADK | Hugging Face
 
 **Frontend, Tooling & UI:**
 TypeScript | React | Next.js | Streamlit
