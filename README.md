@@ -24,7 +24,7 @@ A constraint-aware LLM evaluation, benchmarking, and decision-support control pl
 *   **Contract-Driven Control Room**: Engineered a typed Next.js + TypeScript web interface generated from FastAPI OpenAPI schemas with dynamic model registry CRUD (`GET`/`POST`/`DELETE /models`) and 107+ CI-verified unit tests.
 
 ### 🧹 Agent-GC: Memory-Bounded Task Governance Engine | [Repository](https://github.com/NadiaR96/agent-gc)
-A lightweight, configuration-driven CLI governance engine that audits and reaps stale AI agent workflows while strictly enforcing an absolute **15MB physical RAM ceiling (RSS)**.
+A lightweight, configuration-driven CLI governance engine that audits and reaps stale AI agent workflows while strictly enforcing a strict **15MB process memory delta ceiling (Δ RSS)** per task execution.
 *   **Non-Intrusive Governance Boundaries**: Built runtime middleware decorators (`@enforce_governance_boundary`) wrapping agent execution loops to isolate heap allocation footprints without coupling resource limits to core business logic.
 *   **OS-Level Memory & Zombie Process Auditing**: Utilized `psutil` kernel interfaces to sample live Resident Set Size (RSS), trigger forced cyclic garbage collection (`gc.collect`) when thresholds breach, and reap orphaned child subshells.
 *   **Contract-Driven Task Ingestion**: Enforced strict schema validation via **Typer** and **Pydantic** (`ttl_days`, run metadata, ownership contracts) backed by an automated **Pytest** verification matrix.
